@@ -1,2 +1,9 @@
 donald trump  
-india
+barack obama  
+  
+india  
+america  
+  
+  
+messi
+ronaldo
