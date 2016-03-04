@@ -6,4 +6,5 @@ Front end:
 
 Back end:  
 > insert and retrieve from elastic search using queries.  
+> or  
 > insert and retrieve from mysql. index and search in elastic search.  
