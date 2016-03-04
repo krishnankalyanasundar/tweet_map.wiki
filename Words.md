@@ -3,7 +3,6 @@ barack obama
   
 india  
 america  
-  
-  
-messi
+   
+messi  
 ronaldo
