@@ -14,5 +14,5 @@ socket.error: [Errno 48] Address already in use
 `501 26053 25926   0  1:25AM ttys001    0:00.17 python helloworld.py`   
 `$ kill 26023`
 
-`pgrep python` 
+`pgrep python`  
 `pkill python`  
